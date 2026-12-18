@@ -3,7 +3,11 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Закрывающий тег — дневник прохождения спринтов по вёрстке." />
     <title>Закрывающий тег</title>
+    <link rel="icon" href="./favicon.ico" sizes="any" />
+    <link rel="icon" href="./svg/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./images/apple-touch-icon.png" />
     <link rel="stylesheet" href="./fonts/fonts.css" />
     <link rel="stylesheet" href="./styles/variables.css" />
     <link rel="stylesheet" href="./styles/globals.css" />
@@ -11,8 +15,330 @@
     <link rel="stylesheet" href="./styles/animations.css" />
   </head>
   <body class="page">
-    <header class="header"></header>
-    <main></main>
+    <header class="header content-width">
+      <p class="header__logo" aria-hidden="true">&lt;/HTML&gt;</p>
+      <h1 class="header__title">Закрывающий тег</h1>
+    </header>
+
+    <main class="main content-width">
+      <article class="card">
+        <h2 class="card__title">Фритрек и нулевой спринт: Подготовка к работе</h2>
+        <div class="card__image-wrapper">
+          <img
+            class="card__image card__image--start"
+            src="./images/journey.webp"
+            alt="Пиксельный фургон с освещёнными окнами на фоне гор."
+            width="1024"
+            height="1024"
+            loading="eager"
+            fetchpriority="high"
+          />
+          <span class="card__label" aria-hidden="true">&lt;start&gt;</span>
+        </div>
+        <div class="card__content">
+          <div class="card__text">
+            <p>Когда я открыл первый тренажёр, в голове ещё не было чёткого представления о том, как из нескольких файлов получается страница. Разобраться помогли маленькие задачи. Я менял одно свойство, смотрел на результат и постепенно начинал понимать, за что отвечает каждая строчка.</p>
+            <p>С нулевого спринта запомнилась простая вещь. Чтобы начать, достаточно открыть редактор и сделать одно изменение.</p>
+          </div>
+          <div class="card__buttons">
+            <button class="card__icon-button" type="button" aria-label="Поставить или убрать лайк">
+              <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill-rule="evenodd" d="M12 6H16V9H19V12H20V9H23V6H27V9H30V12H33V21H30V24H27V27H24V30H21V33H18V30H15V27H12V24H9V21H6V12H9V9H12ZM12 9H16V12H19V15H20V12H23V9H27V12H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V12H12Z"/>
+                  <path class="main-body" d="M12 9H16V12H19V15H20V12H23V9H27V12H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V12H12Z"/>
+                  <path class="core" d="M15 12H18V15H21V12H24V21H21V24H18V21H15Z"/>
+                </g>
+                <path class="sparks" d="M18 0H21V4H18ZM3 3H6V6H3ZM33 3H36V6H33ZM0 17H4V20H0ZM35 17H39V20H35ZM6 28H9V31H6ZM30 28H33V31H30ZM18 33H21V36H18Z"/>
+              </svg>
+            </button>
+            <button class="button card__like-button" type="button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2 class="card__title">1 спринт: Я — чистый лист</h2>
+        <div class="card__image-wrapper">
+          <img
+            class="card__image card__image--draft"
+            src="./images/journey.webp"
+            alt=""
+            width="1024"
+            height="1024"
+            loading="lazy"
+            decoding="async"
+          />
+          <span class="card__label" aria-hidden="true">&lt;html&gt;</span>
+        </div>
+        <div class="card__content">
+          <div class="card__text">
+            <p>В первом проекте хотелось сразу увидеть готовую страницу. На деле больше всего времени ушло на разметку и на то, чтобы понять, какие элементы принадлежат одному блоку. Когда структура HTML стала ясной, стили тоже стало легче читать и менять.</p>
+            <p>Теперь я сначала намечаю структуру страницы и только потом берусь за внешний вид.</p>
+          </div>
+          <div class="card__buttons">
+            <button class="card__icon-button" type="button" aria-label="Поставить или убрать лайк">
+              <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill-rule="evenodd" d="M12 6H16V9H19V12H20V9H23V6H27V9H30V12H33V21H30V24H27V27H24V30H21V33H18V30H15V27H12V24H9V21H6V12H9V9H12ZM12 9H16V12H19V15H20V12H23V9H27V12H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V12H12Z"/>
+                  <path class="main-body" d="M12 9H16V12H19V15H20V12H23V9H27V12H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V12H12Z"/>
+                  <path class="core" d="M15 12H18V15H21V12H24V21H21V24H18V21H15Z"/>
+                </g>
+                <path class="sparks" d="M18 0H21V4H18ZM3 3H6V6H3ZM33 3H36V6H33ZM0 17H4V20H0ZM35 17H39V20H35ZM6 28H9V31H6ZM30 28H33V31H30ZM18 33H21V36H18Z"/>
+              </svg>
+            </button>
+            <button class="button card__like-button" type="button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2 class="card__title">1 спринт: А если не получится?</h2>
+        <div class="card__image-wrapper">
+          <img
+            class="card__image card__image--doubt"
+            src="./images/journey.webp"
+            alt=""
+            width="1024"
+            height="1024"
+            loading="lazy"
+            decoding="async"
+          />
+          <span class="card__label" aria-hidden="true">&lt;debug&gt;</span>
+        </div>
+        <div class="card__content">
+          <div class="card__text">
+            <p>Самый знакомый момент в тренажёре — когда правило выглядит правильным, а проверка всё равно его отклоняет. Тогда я открываю DevTools и смотрю, что браузер действительно применил. Бывает, что причина в селекторе или в том, что нужный элемент стоит в соседнем блоке.</p>
+            <p>Проверка по одному свойству помогает быстрее найти место, где код ведёт себя неожиданно.</p>
+          </div>
+          <div class="card__buttons">
+            <button class="card__icon-button" type="button" aria-label="Поставить или убрать лайк">
+              <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill-rule="evenodd" d="M12 6H16V9H19V12H20V9H23V6H27V9H30V12H33V21H30V24H27V27H24V30H21V33H18V30H15V27H12V24H9V21H6V12H9V9H12ZM12 9H16V12H19V15H20V12H23V9H27V12H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V12H12Z"/>
+                  <path class="main-body" d="M12 9H16V12H19V15H20V12H23V9H27V12H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V12H12Z"/>
+                  <path class="core" d="M15 12H18V15H21V12H24V21H21V24H18V21H15Z"/>
+                </g>
+                <path class="sparks" d="M18 0H21V4H18ZM3 3H6V6H3ZM33 3H36V6H33ZM0 17H4V20H0ZM35 17H39V20H35ZM6 28H9V31H6ZM30 28H33V31H30ZM18 33H21V36H18Z"/>
+              </svg>
+            </button>
+            <button class="button card__like-button" type="button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2 class="card__title">2 спринт: Погоня за идеалом</h2>
+        <div class="card__image-wrapper">
+          <img
+            class="card__image card__image--detail"
+            src="./images/journey.webp"
+            alt=""
+            width="1024"
+            height="1024"
+            loading="lazy"
+            decoding="async"
+          />
+          <span class="card__label" aria-hidden="true">&lt;css&gt;</span>
+        </div>
+        <div class="card__content">
+          <div class="card__text">
+            <p>С макетом легко застрять на нескольких пикселях. В проекте «Оно тебе надо» особенно заметно, как отступы и выравнивание влияют друг на друга. После правок я сравнивал блок целиком, чтобы изменение в одном месте не сбило соседние элементы.</p>
+            <p>Готовым для меня стал тот вариант, в котором понятно, почему каждый блок стоит на своём месте.</p>
+          </div>
+          <div class="card__buttons">
+            <button class="card__icon-button" type="button" aria-label="Поставить или убрать лайк">
+              <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill-rule="evenodd" d="M12 6H16V9H19V12H20V9H23V6H27V9H30V12H33V21H30V24H27V27H24V30H21V33H18V30H15V27H12V24H9V21H6V12H9V9H12ZM12 9H16V12H19V15H20V12H23V9H27V12H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V12H12Z"/>
+                  <path class="main-body" d="M12 9H16V12H19V15H20V12H23V9H27V12H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V12H12Z"/>
+                  <path class="core" d="M15 12H18V15H21V12H24V21H21V24H18V21H15Z"/>
+                </g>
+                <path class="sparks" d="M18 0H21V4H18ZM3 3H6V6H3ZM33 3H36V6H33ZM0 17H4V20H0ZM35 17H39V20H35ZM6 28H9V31H6ZM30 28H33V31H30ZM18 33H21V36H18Z"/>
+              </svg>
+            </button>
+            <button class="button card__like-button" type="button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2 class="card__title">2 спринт: О тех, кто рядом</h2>
+        <div class="card__image-wrapper">
+          <img
+            class="card__image card__image--team"
+            src="./images/journey.webp"
+            alt=""
+            width="1024"
+            height="1024"
+            loading="lazy"
+            decoding="async"
+          />
+          <span class="card__label" aria-hidden="true">&lt;review&gt;</span>
+        </div>
+        <div class="card__content">
+          <div class="card__text">
+            <p>Когда застреваешь, полезно проговорить, что ты уже проверил. Так проще заметить пропущенный шаг, а объяснение друга или подсказка становятся понятнее. С чужими решениями я стараюсь разбираться так же: сначала выяснить, какой приём использован, а потом повторить его на своём примере.</p>
+            <p>Хороший разбор оставляет после себя способ решить ещё одну похожую задачу.</p>
+          </div>
+          <div class="card__buttons">
+            <button class="card__icon-button" type="button" aria-label="Поставить или убрать лайк">
+              <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill-rule="evenodd" d="M12 6H16V9H19V12H20V9H23V6H27V9H30V12H33V21H30V24H27V27H24V30H21V33H18V30H15V27H12V24H9V21H6V12H9V9H12ZM12 9H16V12H19V15H20V12H23V9H27V12H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V12H12Z"/>
+                  <path class="main-body" d="M12 9H16V12H19V15H20V12H23V9H27V12H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V12H12Z"/>
+                  <path class="core" d="M15 12H18V15H21V12H24V21H21V24H18V21H15Z"/>
+                </g>
+                <path class="sparks" d="M18 0H21V4H18ZM3 3H6V6H3ZM33 3H36V6H33ZM0 17H4V20H0ZM35 17H39V20H35ZM6 28H9V31H6ZM30 28H33V31H30ZM18 33H21V36H18Z"/>
+              </svg>
+            </button>
+            <button class="button card__like-button" type="button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2 class="card__title">3 спринт: Обходные стратегии</h2>
+        <div class="card__image-wrapper">
+          <img
+            class="card__image card__image--route"
+            src="./images/journey.webp"
+            alt=""
+            width="1024"
+            height="1024"
+            loading="lazy"
+            decoding="async"
+          />
+          <span class="card__label" aria-hidden="true">&lt;grid&gt;</span>
+        </div>
+        <div class="card__content">
+          <div class="card__text">
+            <p>В адаптивной вёрстке привычка задавать всё в пикселях быстро мешает. Связка Grid, <code>minmax()</code> и <code>clamp()</code> помогает описать, как макет должен вести себя между контрольными ширинами. Это особенно заметно, когда растягиваешь окно и видишь, что карточки перестраиваются сами.</p>
+            <p>Раньше я подгонял размер блока. Теперь чаще задаю диапазон, в котором блоку удобно жить.</p>
+          </div>
+          <div class="card__buttons">
+            <button class="card__icon-button" type="button" aria-label="Поставить или убрать лайк">
+              <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill-rule="evenodd" d="M12 6H16V9H19V12H20V9H23V6H27V9H30V12H33V21H30V24H27V27H24V30H21V33H18V30H15V27H12V24H9V21H6V12H9V9H12ZM12 9H16V12H19V15H20V12H23V9H27V12H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V12H12Z"/>
+                  <path class="main-body" d="M12 9H16V12H19V15H20V12H23V9H27V12H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V12H12Z"/>
+                  <path class="core" d="M15 12H18V15H21V12H24V21H21V24H18V21H15Z"/>
+                </g>
+                <path class="sparks" d="M18 0H21V4H18ZM3 3H6V6H3ZM33 3H36V6H33ZM0 17H4V20H0ZM35 17H39V20H35ZM6 28H9V31H6ZM30 28H33V31H30ZM18 33H21V36H18Z"/>
+              </svg>
+            </button>
+            <button class="button card__like-button" type="button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2 class="card__title">3 спринт: Когда опускаются руки</h2>
+        <div class="card__image-wrapper">
+          <img
+            class="card__image card__image--pause"
+            src="./images/journey.webp"
+            alt=""
+            width="1024"
+            height="1024"
+            loading="lazy"
+            decoding="async"
+          />
+          <span class="card__label" aria-hidden="true">&lt;pause&gt;</span>
+        </div>
+        <div class="card__content">
+          <div class="card__text">
+            <p>Когда подряд ломается несколько заданий, хочется исправить сразу весь файл. Мне помогает короткая пауза. После неё я снова читаю условие и проверяю только то свойство или тот селектор, о котором говорит задание.</p>
+            <p>Одна маленькая правка с понятным результатом лучше всего помогает вернуться к работе.</p>
+          </div>
+          <div class="card__buttons">
+            <button class="card__icon-button" type="button" aria-label="Поставить или убрать лайк">
+              <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill-rule="evenodd" d="M12 6H16V9H19V12H20V9H23V6H27V9H30V12H33V21H30V24H27V27H24V30H21V33H18V30H15V27H12V24H9V21H6V12H9V9H12ZM12 9H16V12H19V15H20V12H23V9H27V12H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V12H12Z"/>
+                  <path class="main-body" d="M12 9H16V12H19V15H20V12H23V9H27V12H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V12H12Z"/>
+                  <path class="core" d="M15 12H18V15H21V12H24V21H21V24H18V21H15Z"/>
+                </g>
+                <path class="sparks" d="M18 0H21V4H18ZM3 3H6V6H3ZM33 3H36V6H33ZM0 17H4V20H0ZM35 17H39V20H35ZM6 28H9V31H6ZM30 28H33V31H30ZM18 33H21V36H18Z"/>
+              </svg>
+            </button>
+            <button class="button card__like-button" type="button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2 class="card__title">«Сейчас я здесь»</h2>
+        <div class="card__image-wrapper">
+          <img
+            class="card__image card__image--finish"
+            src="./images/journey.webp"
+            alt=""
+            width="1024"
+            height="1024"
+            loading="lazy"
+            decoding="async"
+          />
+          <span class="card__label" aria-hidden="true">&lt;/html&gt;</span>
+        </div>
+        <div class="card__content">
+          <div class="card__text">
+            <p>Я уже могу собрать страницу по макету, сделать её адаптивной, подключить скрипт и отправить проект на GitHub. Разница с началом особенно заметна, когда открываю свой первый код и понимаю, что теперь смог бы объяснить его по блокам.</p>
+            <p>Дальше хочу применить то, чему научился, в настоящей витрине магазина одежды.</p>
+          </div>
+          <div class="card__buttons">
+            <button class="card__icon-button" type="button" aria-label="Поставить или убрать лайк">
+              <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill-rule="evenodd" d="M12 6H16V9H19V12H20V9H23V6H27V9H30V12H33V21H30V24H27V27H24V30H21V33H18V30H15V27H12V24H9V21H6V12H9V9H12ZM12 9H16V12H19V15H20V12H23V9H27V12H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V12H12Z"/>
+                  <path class="main-body" d="M12 9H16V12H19V15H20V12H23V9H27V12H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V12H12Z"/>
+                  <path class="core" d="M15 12H18V15H21V12H24V21H21V24H18V21H15Z"/>
+                </g>
+                <path class="sparks" d="M18 0H21V4H18ZM3 3H6V6H3ZM33 3H36V6H33ZM0 17H4V20H0ZM35 17H39V20H35ZM6 28H9V31H6ZM30 28H33V31H30ZM18 33H21V36H18Z"/>
+              </svg>
+            </button>
+            <button class="button card__like-button" type="button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="footer content-width">
+      <button class="button save-button" type="button" aria-haspopup="dialog">
+        <svg class="button__icon save-button__icon" width="21" height="21" viewBox="0 0 39 39" aria-hidden="true">
+          <use href="./svg/floppy.svg#floppy" />
+        </svg>
+        <span class="button__text">Сохранить на память</span>
+      </button>
+    </footer>
+
+    <dialog class="save-dialog" aria-labelledby="save-dialog-text">
+      <svg class="save-dialog__icon" width="39" height="39" viewBox="0 0 39 39" aria-hidden="true">
+        <use href="./svg/floppy.svg#floppy" />
+      </svg>
+      <p id="save-dialog-text">Вставьте дискету, чтобы продолжить</p>
+      <form class="save-dialog__form" method="dialog">
+        <button class="button save-dialog__button" type="submit">
+          <span class="button__text">ОК</span>
+        </button>
+      </form>
+    </dialog>
     <script src="./scripts/like.js"></script>
+    <script src="./scripts/dialog.js"></script>
   </body>
 </html>
